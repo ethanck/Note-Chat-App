@@ -21,6 +21,8 @@ The original Swift app is kept in its own folder. This repository is a separate 
 
 Use Node 20 for Expo and Xcode tooling. The version is pinned in `.nvmrc`; the machine's default Node version must not be used for CocoaPods or Expo autolinking. Keep one local checkout as the source of truth and open the `ios/NoteAppChat.xcworkspace` inside that same checkout.
 
+The checked-in `ios/` project is intentional and is the native source of truth for this repository. Native bundle settings, capabilities, icons, and Expo module integration live in that Xcode project; `app.json` contains only shared Expo metadata and web settings so Prebuild does not silently overwrite the native project.
+
 ```sh
 nvm use
 npm install

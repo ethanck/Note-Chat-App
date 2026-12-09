@@ -2,34 +2,9 @@
   "expo": {
     "name": "Note App Chat",
     "slug": "note-app-chat",
-    "scheme": "noteappchat",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true,
-      "bundleIdentifier": "com.ethankurtz.noteappchat",
-      "buildNumber": "1"
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
-    },
     "web": {
       "favicon": "./assets/favicon.png"
-    },
-    "plugins": [
-      "expo-sqlite",
-      "expo-secure-store",
-      "expo-sharing",
-      "expo-web-browser",
-      "expo-font"
-    ]
+    }
   }
 }
